@@ -1,0 +1,5 @@
+{
+  "shortName": "Bleed",
+  "knobs": [{"key": "bleed", "label": "Bleed"}, {"key": "source", "label": "Source"}, {"key": "decay", "label": "Decay"}],
+  "shiftKnobs": [{"key": "tone", "label": "Tone"}, {"key": "chance", "label": "Chance"}, {"key": "output", "label": "Output"}]
+}
